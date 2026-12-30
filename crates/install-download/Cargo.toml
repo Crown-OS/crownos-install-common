@@ -1,0 +1,16 @@
+[package]
+name = "install-download"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+install-catalog.workspace = true
+sha2.workspace = true
+hex.workspace = true
+thiserror.workspace = true
+ureq = { version = "2.12", default-features = false, features = ["tls"] }
+url.workspace = true
+
+[dev-dependencies]
+tempfile.workspace = true

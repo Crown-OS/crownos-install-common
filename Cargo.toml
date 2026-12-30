@@ -1,0 +1,26 @@
+[workspace]
+resolver = "3"
+members = ["crates/*"]
+
+[workspace.package]
+version = "0.1.0"
+edition = "2024"
+license = "MIT OR Apache-2.0"
+
+[workspace.dependencies]
+install-platform = { path = "crates/install-platform" }
+install-catalog = { path = "crates/install-catalog" }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+thiserror = "2"
+sha2 = "0.10"
+uuid = { version = "1", features = ["v4", "serde"] }
+semver = "1"
+hex = "0.4"
+url = "2"
+ring = "0.17"
+tempfile = "3"
+
+[profile.release]
+lto = "thin"
+codegen-units = 1
